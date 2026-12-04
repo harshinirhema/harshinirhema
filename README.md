@@ -4,7 +4,7 @@
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=750&lines=Turning+Enterprise+Data+into+Executive+Decisions;Power+BI+%7C+SQL+Data+Modeling+%7C+Python+Automation;Open+to+Data+Analyst%2C+BI+%26+MIS+Roles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=00B4D8&center=true&vCenter=true&width=780&lines=Turning+Enterprise+Data+into+Executive+Decisions;Power+BI+%7C+Advanced+Excel+%7C+SQL+Data+Modeling;Automated+MIS+Reporting+%26+Python+Pipelines" alt="Typing SVG" />
   </a>
 </div>
 
@@ -17,15 +17,19 @@
   <a href="mailto:harshinirhema08@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://drive.google.com/file/d/1L23OGyYvuk_DytvkFzUnbSl5rVYwAvMR/view?usp=drivesdk">
-    <img src="https://img.shields.io/badge/Resume-00B4D8?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" />
-  </a>
   <img src="https://komarev.com/ghpvc/?username=harshinirhema&color=00b4d8&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
 <br />
 
-### About Me
+<!-- Animated Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</div>
+
+### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW5lenZxOW55d2x2b2o5NGR3OG96bnh5cnR4bnN2bXljdW5tOTc3biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/VgCDAzcKvsR6OM0uWg/giphy.gif" width="32" /> About Me
+
+<img align="right" width="320" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2Y5OW5oamN0bzJtMDFpNmQ5bm40ejJ5eWN5cnM5cnY3bmR6bW53YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPEqDGUULpEU0aQ/giphy.gif" alt="Animated Data Analytics & Reporting Dashboard" />
 
 I'm **Harshini R**, a Data & Business Intelligence Analyst based in Chennai, India, focused on turning messy enterprise data into reliable reporting pipelines and clear executive decisions.
 
@@ -34,11 +38,18 @@ I'm **Harshini R**, a Data & Business Intelligence Analyst based in Chennai, Ind
 - **Open To:** Data Analyst, Business Intelligence Analyst, Reporting / MIS Analyst, and Python Developer roles across Chennai, Bangalore, and Coimbatore.
 - **Currently Exploring:** Building practical workflows with Generative AI and NLP alongside core BI & SQL analytics.
 
----
+<br clear="both" />
 
-### Tech Stack
+<!-- Animated Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</div>
 
-**Business Intelligence & Reporting**
+### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYm5iZWV2cnI5OGI2cnB3eWx5bnY2a2N2anZ4enI5b2N2anZ4enI5YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/iY8CRBdQXODJSCERIr/giphy.gif" width="30" /> Tech Stack & Reporting Toolkit
+
+<img align="right" width="280" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExd2V4aG55cm54b2Z0eWx2aG55cm54b2Z0eWx2aG55cm54b2Z0eWx2YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l0HlNaQ6gWfllcjDO/giphy.gif" alt="Animated Spreadsheet & Chart Metrics" />
+
+**Business Intelligence & Excel Automation**
 <p>
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/DAX_%26_Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="DAX & Power Query" />
@@ -46,14 +57,14 @@ I'm **Harshini R**, a Data & Business Intelligence Analyst based in Chennai, Ind
   <img src="https://img.shields.io/badge/VBA_%2F_Macros-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="VBA / Macros" />
 </p>
 
-**Databases & Querying**
+**Databases & Enterprise Migration**
 <p>
   <img src="https://img.shields.io/badge/MySQL_8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQL_Data_Modeling-336791?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/SAP_Data_Migration-0FAAFF?style=for-the-badge&logo=sap&logoColor=white" alt="SAP" />
 </p>
 
-**Python & Automation (Working Knowledge)**
+**Python & Data Pipelines**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
@@ -61,15 +72,20 @@ I'm **Harshini R**, a Data & Business Intelligence Analyst based in Chennai, Ind
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
 </p>
 
-**Currently Learning**
+**Currently Exploring**
 <p>
   <img src="https://img.shields.io/badge/Generative_AI-6E40C9?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" />
   <img src="https://img.shields.io/badge/NLP-00B4D8?style=for-the-badge&logo=python&logoColor=white" alt="NLP" />
 </p>
 
----
+<br clear="both" />
 
-### Interactive Project Showcase
+<!-- Animated Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</div>
+
+### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExa255cm54b2Z0eWx2aG55cm54b2Z0eWx2aG55cm54b2Z0eWx2aG55YyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/QssGEmpkyEOhBCb7e1/giphy.gif" width="30" /> Interactive Project Showcase
 
 <details open>
   <summary><b>1. Power BI Executive Dashboard</b> — <i>KPI Modeling, DAX & Drill-Through Reporting</i></summary>
@@ -96,16 +112,19 @@ I'm **Harshini R**, a Data & Business Intelligence Analyst based in Chennai, Ind
   <br />
   <ul>
     <li><b>Focus:</b> Automated data validation, anomaly flagging, and formatted executive workbook generation.</li>
-    <li><b>Tools:</b> Python, Pandas, OpenPyXL</li>
+    <li><b>Tools:</b> Python, Pandas, OpenPyXL, Excel Macros</li>
     <li><b>Link:</b> <a href="#">View Repository →</a></li>
   </ul>
 </details>
 
 <br />
 
----
+<!-- Animated Divider -->
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
+</div>
 
-### Live GitHub Activity & Metrics
+### <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbW5lenZxOW55d2x2b2o5NGR3OG96bnh5cnR4bnN2bXljdW5tOTc3biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/kH1DBkPNyZPOk0BxrM/giphy.gif" width="30" /> Live GitHub Activity & Reporting Metrics
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=harshinirhema&bg_color=0D1117&color=00B4D8&line=00B4D8&point=FFFFFF&area=true&hide_border=true" alt="Harshini's Contribution Graph" width="100%" />
